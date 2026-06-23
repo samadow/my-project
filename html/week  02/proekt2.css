@@ -1,0 +1,92 @@
+.hi{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    gap: 30px;
+}
+
+.hii:hover{
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}
+.hj:hover{
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}
+.hn:hover{
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}
+.hj:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.jh:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.m1{
+    width:100%;
+    height: 850px;
+    background-color: rgb(16, 12, 7);
+    background-image: url(https://www.w3schools.com/w3images/hamburger.jpg);
+    background-size: cover;
+    color:gray;
+
+}
+.M2{
+    display: flex;
+    gap: 100px;
+}
+.m2{
+    width: 500px;
+    height: 600px;
+    background-color: black;
+    margin-top: 100px;
+    margin-left: 200px;
+}
+.m3{
+    width: 480px;
+    height: 500px;
+    margin-top: 100px ;
+}
+.m5{
+    width: 450px;
+    height: 700px;
+    margin-top: 170px;
+    margin-left: 250px;
+    
+}
+.m6{
+    display: flex;
+    gap: 50px;
+
+}
+.m7{
+    width: 80%;
+    height: 50px;
+    border-bottom: solid 1px;
+    margin-left: 150px;
+}
+.m8{
+    width: 170px;
+    height: 40px;
+    margin-left: 150px;
+    margin-top: 50px;
+    background-color: rgba(217, 218, 220, 0.963);
+}
+.m8:hover{
+    background-color: rgb(104, 99, 99);
+    cursor: pointer;
+
+}
+.m9{
+    
+    margin-left: 150px;
+}

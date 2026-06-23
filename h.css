@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+}
+body{
+    background-color:#081425;
+}
+.m{
+    width: 100%;
+    height: 50px;
+    background-color: #111C2D;
+    /* margin: auto; */
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+}
+.m1{
+    width: 220px;
+    height: 500px;
+    background-color: #111C2D;
+}
+.m2{
+    color: white;
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    margin-left: 20px;
+
+}
+.m3{
+    width: 340px;
+    height: 200px;
+    margin-left: 100px;
+    padding-top: 300px;
+    color:#C6C6CD;
+    /* background-color: #111C2D; */
+}
+.m4{
+    width: 790px;
+    height: 500px;
+    background-image: url(https://tse3.mm.bing.net/th/id/OIP.pSMSU4DfxvowXqHS0eEeCQHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    /* background-color: aqua; */
+}
+.m5{
+    width: 300px;
+    height: 500px;
+    background-color: #111C2D;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    margin-left: 20px;
+    padding-left:30px;
+}
+.m11{
+    display: flex;
+    gap: 50px;
+}
+.m7{
+    width: 550px;
+    height: 460px;
+    background-image: url(BMW\ 7\ Series\ Interior.png);
+    background-size: cover;
+    margin-top: 40px;
+    /* background-color: magenta; */
+}
+.m8{
+    width: 512px;
+    height: 460px;
+    color: white;
+    background-color: #111C2D;
+    margin-left: 10px;
+    margin-top: 40px;
+    font-size: 15px;
+    padding-top: 10px;
+    /* display: flex; */
+}
+.m9{
+    width: 590px;
+    height: 380px;
+    margin-top: 110px;
+    /* back/    ground-color: aliceblue; */
+}
+.m10{
+    width: 200px;
+    height: 200px;
+    background-color:#111C2D;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    padding-left: 22px;
+    /* margin-top: 110px; */
+    color: rgb(126, 121, 121);
+}
+.m12{
+    width: 512px;
+    height: 460px;
+    padding-left: 20px;
+    background-color: #111C2D;
+    color: white;
+}
+.m15{
+    width: 350px;
+    height: 130px;
+    background-image: url(Mercedes-Benz\ S-Class\ Interior.png);
+    background-size: cover;
+    color: white;
+    padding-top: 390px;
+    padding-left: 50px;
+}
+.m20{
+    width: 220px;
+    height: 2600px;
+    background-color: #111C2D;
+}
+
+.mm0{
+    width: 1140px;
+    height: 300px;
+    background-color: aliceblue;
+    margin-left: 260px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1HP-0F2D8_q0bKdFJriCM7AncFrLwWR52zw&s);
+    background-size: cover;
+    margin-top: 100px;
+    color:#3a1302;
+    text-align: center;
+    padding-top: 300px;
+}

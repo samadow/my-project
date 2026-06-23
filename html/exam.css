@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+}
+.l{
+    
+    width: 100%;
+    height: 50px;
+    display: flex;
+    background-color: rgb(175, 169, 169);
+}
+.o{
+    width: 400px;
+    height: 50px;
+    background-color: rgb(123, 123, 130);
+}
+.a{
+    width: 1110px;
+    height: 40px;
+    background-color: gray;
+    margin-left:150px ;
+}
+.po{
+    width: 1100px;
+    height: 200px;
+    display: flex;
+    background-color: rgb(171, 160, 160);
+    margin-left: 150px;
+}
+.f{
+    width: 275px;
+    height:200px ;
+    
+    background-color: rgba(244, 240, 234, 0.927);
+}
+.f1{
+     width: 275px;
+    height:200px ;
+    display: ;
+    background-color: rgb(139, 131, 129);
+}
+.f2{
+     width: 275px;
+    height:200px ;
+    display: ;
+    background-color: rgb(75, 74, 72);
+}
+.f3{
+     width: 275px;
+    height:200px ;
+    display: ;
+    background-color: rgb(12, 10, 6);
+}
+
+.y{
+    width: 300px;
+    height: 400px;
+    background-color: rgb(244, 244, 240);
+    margin-left:120px ;
+    border: solid 2px;
+    
+    
+}
+.i{
+    width:300px ;
+    height: 90px;
+    background-color: black;
+    
+}
+.r{
+    width: 300px;
+    height: 50px;
+    
+}
+.ml{
+    margin: auto;
+    padding: auto;
+}
+.mj{
+    display: flex;
+}
+.as{
+    width: 1100px;
+    height: 430px;
+    margin-left: 120px;
+    background-color: rgb(232, 224, 224);
+    display: flex;
+    gap: 15px;
+}
+.nm{
+    width: 366px;
+    height: 430px;
+    background-color: aliceblue;
+}
+.ko{
+    width: 1099px;
+    height: 30px;
+    border: solid 2px;
+    
+}
+.kil{
+    width: 1100px;
+    height: 400px;
+    background-color: aliceblue;
+    margin-left: 120px;
+}
+.poi{
+    width: 100px;
+    height: 60px;
+}
+.j1{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(218, 218, 218);
+}
+.it{
+    margin-left:142px ;
+}

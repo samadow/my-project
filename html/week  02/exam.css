@@ -1,0 +1,190 @@
+.m{
+    width: 1440px;
+    height: 20px;
+    /* background-color: black; */
+    display: flex;
+    gap: 550px;
+    
+}
+.m1{
+    width: 1440px;
+    height: 606px;
+    /* background-color: beige; */
+    background-image: url(image.png);
+    background-size: cover;
+    /* display: flex; */
+    /* text-align: center; */
+    margin: auto;
+}
+.l1{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    margin-left: 580px;
+    /* padding-bottom: 20px; */
+    
+}
+.ml{
+    margin-top: 100px;
+    padding-top: 100px;
+
+}
+.ml1{
+    width: 200px;
+    height: 400px;
+    /* background-color: rgb(1, 2, 2); */
+    /* margin: auto; */
+}
+.m3{
+    display: flex;
+    gap: 30px;
+    margin-left:500px;
+}
+.m4{
+    width: 1440px;
+    height: 600px;
+    margin-top: 90px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    background-image: url(image.png);
+    background-size: cover;
+    margin: auto;
+}
+.m0{
+    width: 300px;
+    height: 630;
+    /* margin-top: 100px; */
+    /* margin-left: 355px; */
+    background-color: black;
+}
+.m12{
+    width: 600px;
+    height: 800px;
+    /* back/ground-color: black; */
+    margin-top: 60px;
+    margin-left: 430px;
+}
+.m7{
+    width: 1440px;
+    height: 1000px;
+    margin-top: 500px;
+    margin: auto;
+    background-image: url(bf8a40060807c258cf8e59f06ca2bac424b8729c\ \(1\).jpg);
+    background-size: cover;
+}
+.ml12{
+    width:300px;
+    height: 200px;
+    color: white;
+    text-align: center;
+    /* background-color: black; */
+}
+.a1{
+    margin-top: 90px;
+    text-align: center;
+}
+.ma1{
+    width: 350px;
+    height: 360px;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    background-color: black;
+    background-image: url(43db88e72d9e1d6654b0f29ed569c8b5e8755c40.jpg);
+    background-size: cover;
+    /* filter: brightness(70%); */
+}
+.ma2{
+    width: 350px;
+    height: 360px;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    background-color: black;
+    background-image: url(6864323b293b2779715361b1e6db6a20602d46b7.jpg);
+    background-size: cover;
+    /* filter: brightness(70%); */
+}
+.ma3{
+    width: 350px;
+    height: 360px;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    background-color: black;
+    background-image: url(bf042bf485930d7575a01bf84bd549899349ba1f.jpg);
+    background-size: cover;
+    /* filter: brightness(70%); */
+}
+.ma4{
+    width: 350px;
+    height: 360px;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    background-color: black;
+    background-image: url(d09944e945ee0e88eaae365ee94dadbf3bb64fce.jpg);
+    background-size: cover;
+    /* filter: brightness(70%); */
+}
+.ma5{
+    width: 350px;
+    height: 360px;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    background-color: black;
+    background-image: url(7d4d2799f7497fd18a75ce9d4bc997958be4b912.jpg);
+    background-size: cover;
+    /* filter: brightness(70%); */
+}
+.ma6{
+    width: 350px;
+    height: 360px;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    background-color: black;
+    background-image: url(d686836bad0a4b7c018b32ada88b8cc0bb68495a.jpg);
+    background-size: cover;
+    /* filter: brightness(70%); */
+}
+.mk{
+    width: 1440px;
+    height: 616px;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+    /* background-color: black; */
+    background-image: url(01fa1a4147a033c00196c7d2c2877b9512e67509.jpg);
+    background-size: cover;
+    margin: auto;
+    margin-top: 100px;
+}
+.mk2{
+    width: 250px;
+    height: 259px;
+    /* margin: auto; */
+    border: 1px solid grey;
+    border-radius: 16px;
+    text-align: center  ;
+    /* background-color: black; */
+}
+.mk7{
+    width: 1449px;
+    height: 1200px;
+    margin-top: 300px;
+    /* text-align: center; */
+    color: white;
+    background-color: black;
+    margin: auto;
+    background-image: url(7307fe493664d5f79db95077465ecd723d6175bf.jpg);
+    background-size: cover;
+}
+.m12l{
+    width: 1440px;
+    height: 340px;
+    background-color: #023047;
+    margin: auto;
+}

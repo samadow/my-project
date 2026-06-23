@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+}
+.t{
+    display: flex;
+    gap: 10px;
+    margin-left: 20%;
+    gap: 200px;
+}
+.yi{
+    width: 30%;
+    height: 220px;
+    
+
+    
+}
+.r{
+    margin-top: 60px;
+    font-family: sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+}
+.ji{
+    margin-top: 50px;
+}
+.img1{
+    width: 30%;
+    height: 550px;
+    margin-left: 20%;
+
+}
+.pi{
+    display: flex;
+    gap: 20px;
+
+}
+.nm{
+    width: 25%;
+    height: 550px;
+    
+
+    
+}
+.it{
+    width: 900px;
+    height: 204px;
+    margin-left:20% ;
+    margin-top: 90px;
+    display: flex;
+    
+
+
+}
+.h1{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(8, 13, 13);
+    color: white;
+}
+.h2{
+    width: 300px;
+    height: 200px;
+    background-color:gray;
+    color: white;
+}
+.h3{
+    width: 300px;
+    height: 196px;
+    background-color: white;
+    color: rgb(8, 7, 7);
+    border: solid 2px;
+}

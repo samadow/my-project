@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+}
+.m{
+    width: 97%;
+    height: 50px;
+    /* background-color/: bisque; */
+    margin: auto;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 15px;
+}
+.m1{
+    width: 97%;
+    height: 800px;
+    margin: auto;
+    /* background-color: aqua; */
+    background-image: url(Image.png);
+    background-size: cover;
+    color: white;
+}
+.m2{
+    width: 97%;
+    height: 600px;
+    /* background-color: aqua; */
+    margin: auto;
+    margin-top: 90px;
+    display: flex;
+    gap: 70px;
+}
+.l1{
+    width: 500px;
+    height: 500px;
+    background-color: aliceblue;
+    /* margin-top: px; */
+    background-image: url(AB6AXuC70LeOwSPx7NCQUZqhQ0CDPCYKYa9gF-MCqMLqx6dqYqROLikpuJJR1lMfDOAhX65d96qJQii-SVhH90F08bGmU9dVSbFRazvV1Z2rq8982wX52IbCt9hsrrGRETiC5SkmorZOjtcCGBesgHA9Tt9-P42IxRpNuzqo4j022EHaLI_t6iQFjAHzbdemRrx8Yz4uwC5ax5MqtyN4Xj8.png);
+    margin-left: 200px;
+}
+.m3{
+    width: 97%;
+    height: 800px;
+    margin: auto;
+    background-color: #F2F3FF;
+    /* text-align: center; */
+    padding-top: 100px;
+}
+.l2{
+    width: 400px;
+    height: 240px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.m5{
+    width: 97%;
+    height: 1291px;
+
+}
+.l3{
+    width: 556px;
+    height: 462px;
+    /* margin: auto; */
+    /* background-color: black; */
+}
+.m7{
+    width: 97%;
+    height: 600px;
+    margin: auto;
+    background-color: #001849;
+    /* display: flex; */
+}
+.l4{
+    width: 360px;
+    height: 310px;
+    background-color: #0a2a69;
+    color: white;
+}
+.m8{
+    width: 97%;
+    height: 500px;
+    margin: auto;
+    margin-top: 80px;
+    background-color: aliceblue;
+}
+.l5{
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    margin-left: 150px;
+    padding-top: 100px;
+    /* margin-top: 100px; */
+    /* background-color: //#001849; */
+}
+.m9{
+    width: 97%;
+    height: 297px;
+    margin-top: 100px;
+    border-bottom: 1px solid grey;
+    /* background-color:red; */
+    display: flex;
+    justify-content: space-between;
+}

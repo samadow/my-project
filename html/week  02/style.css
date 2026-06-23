@@ -1,0 +1,162 @@
+.m1{
+    width: 98%px;
+    height: 600px;
+    background-color: black;
+    background-image: url(https://www.w3schools.com/w3images/architect.jpg);
+    background-size: cover;
+    margin: auto;
+    margin-top: 50px;
+    padding-top: 100px;
+
+}
+
+.hi{
+    background-color: rgb(12, 10, 10);
+    width: 200px;
+    font-size: 25px;
+    margin: auto;
+    color: aliceblue;
+    border-radius: 30px;
+}
+.hi:hover   {
+    background-color: blue;
+    color: black;
+    cursor: pointer;
+}
+.ji{
+    
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+
+
+.mi{
+    width: 300px;
+    height: 230px;
+    background-image: url(https://www.w3schools.com/w3images/house5.jpg);
+    background-size: cover;
+
+}
+.m2{
+    width: 300px;
+    height: 230px;
+    background-image: url(https://www.w3schools.com/w3images/house2.jpg);
+    background-size: cover;
+
+}
+.m4{
+    width: 300px;
+    height: 230px;
+   background-image: url(https://www.w3schools.com/w3images/house4.jpg);
+    background-size: cover;
+
+}
+.m5{
+    width: 300px;
+    height: 230px;
+    background-image: url(https://www.w3schools.com/w3images/house5.jpg);
+    background-size: cover;
+
+}
+.m6{
+    width: 300px;
+    height: 230px;
+    background-image: url(https://www.w3schools.com/w3images/house4.jpg);
+    background-size: cover;
+
+}
+.m6{
+    width: 300px;
+    height: 230px;
+    background-image: url(https://www.w3schools.com/w3images/house4.jpg);
+    background-size: cover;
+
+}
+.m7{
+    width: 300px;
+    height: 230px;
+    background-image: url(https://www.w3schools.com/w3images/house3.jpg);
+    background-size: cover;
+
+}
+
+
+
+
+.m98{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    margin-left: 80px;
+
+    
+}
+.mp{
+    background-color: black;
+    width: 150px;
+    height: 30px;
+    color: white;
+
+}
+.mo{
+    
+    margin-top: 60px;
+}
+.p1{
+    font-size: 40px;
+    font-weight: 30;
+    
+}
+.m3{
+    width: 350px;
+    height: 500px;
+    
+}
+.rt{
+    display: flex;
+    gap: 10px;
+    margin-top: 60px;
+    margin-left: 20px;
+}
+.t1{
+    font-size: 30px;
+    font-weight: 10;
+    font-family: sans-serif;
+}
+.o{ 
+    margin-top: 25px;
+    text-align: center;
+    width: 330px;
+    height: 40px;
+    background-color:hwb(0 72% 27%); 
+}
+.o:hover{
+    background-color: aliceblue;
+    cursor: pointer;
+}
+.c1{
+    width: 90%;
+    height: 35px; 
+    border: solid 1px;
+}
+.s{
+    width: 170px;
+    height: 40px;
+    background-color: black;
+    color: white;
+
+}
+.s:hover{
+    background-color: rgba(192, 30, 30, 0.043);
+    cursor: pointer;
+}
+.g{
+    text-align: center;
+    padding-top: 20px;
+    width: 98%;
+    height: 60px;
+    background-color: black;
+    color: white;
+}

@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+}
+table{
+    border: 2px solid rgb(225, 224, 224);
+    /* border-collapse: collapse; */
+    width: 500px;
+    height: 400px;
+    
+
+}
+td{
+    padding: 20px;
+    border:solid 2px black;
+    x
+}
+td:hover{
+    background-color black;
+    cursor: pointer;
+}
+.m{
+}
